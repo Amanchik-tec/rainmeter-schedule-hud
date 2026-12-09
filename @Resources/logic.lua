@@ -1,4 +1,4 @@
-﻿SCHEDULE = {[0]={}, [1]={}, [2]={}, [3]={}, [4]={}, [5]={}, [6]={}}
+SCHEDULE = {[0]={}, [1]={}, [2]={}, [3]={}, [4]={}, [5]={}, [6]={}}
 NOTES = {}
 SYNC_STATUS = nil
 
@@ -147,7 +147,7 @@ function CleanSubdomain(raw)
     return s
 end
 
-function Initialize()
+function ScheduleInit()
     RES_PATH = SKIN:GetVariable("@") or ""
     VARS_FILE = RES_PATH .. "Variables.inc"
     NOTES_FILE = RES_PATH .. "notes_data.lua"
@@ -393,7 +393,7 @@ function GetEduDotColor()
     end
 end
 
-function Update()
+function ScheduleUpdate()
     local t = THEMES[CURRENT_THEME_IDX] or THEMES[1]
     local now = os.date("*t")
     local today = now.wday - 1
@@ -592,4 +592,8 @@ function Update()
 
     SKIN:Bang("!UpdateMeter", "*")
     SKIN:Bang("!Redraw")
+end
+
+function Update()
+    ScheduleUpdate()
 end
