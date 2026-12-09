@@ -1,0 +1,20 @@
+{
+  "rename_subjects": {
+    "GENERIC CLUB NAME": {
+      "name": "ROBOTICS CLUB",
+      "group": "CLUB"
+    }
+  },
+  "rules": [
+    {
+      "match": {
+        "days": [2, 4],
+        "start": "18:30"
+      },
+      "set": {
+        "name": "OLYMPIAD GEOGRAPHY",
+        "group": "CLUB"
+      }
+    }
+  ]
+}

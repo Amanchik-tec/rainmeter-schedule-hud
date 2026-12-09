@@ -1,0 +1,25 @@
+[Variables]
+ThemeIndex=1
+ClassLabel=SCHEDULE
+FontMain=Segoe UI
+FontMono=Consolas
+CardBgDefault=15,15,20,65
+CardBgHover=255,255,255,34
+CardBgActive=255,255,255,55
+CardBorderDefault=255,255,255,50
+CardBorderHover=255,255,255,150
+CardBorderActive=255,255,255,230
+PillBgDefault=15,15,20,75
+PillBgHover=255,255,255,42
+PillBorderDefault=255,255,255,65
+PillBorderHover=255,255,255,175
+PillAccentBg=255,255,255,45
+PillAccentHover=255,255,255,78
+PillAccentBorder=255,255,255,175
+ThemeDotFill=255,255,255,95
+EduDotColor=110,235,170,235
+TextPrimary=255,255,255,245
+TextSecondary=255,255,255,175
+TextMuted=255,255,255,120
+ProgressBg=255,255,255,45
+ProgressFill=255,255,255,245

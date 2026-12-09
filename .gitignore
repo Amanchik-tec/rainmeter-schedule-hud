@@ -1,0 +1,25 @@
+# ==========================================
+# SECRETS & PERSONAL CREDENTIALS (NEVER COMMIT)
+# ==========================================
+@Resources/credentials.json
+credentials.json
+*.secret
+.env
+
+# ==========================================
+# PERSONAL USER DATA & GENERATED FILES
+# ==========================================
+@Resources/schedule_data.lua
+@Resources/notes_data.lua
+@Resources/overrides.json
+@Resources/sync_status.lua
+@Resources/sync.log
+*.tmp
+
+# ==========================================
+# PYTHON & OS ARTIFACTS
+# ==========================================
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
